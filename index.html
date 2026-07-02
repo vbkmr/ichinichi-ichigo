@@ -9,7 +9,7 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'none';
                script-src 'self' https://cdn.jsdelivr.net https://www.googletagmanager.com;
-               style-src 'self' https://fonts.googleapis.com;
+               style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net;
                font-src https://fonts.gstatic.com;
                connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com;
                img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com;
@@ -62,12 +62,19 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Shippori+Mincho:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- kon-iro (紺色) design tokens + light/dark themes; must load before style.css -->
-    <link rel="stylesheet" href="kon-iro.css" />
+    <!-- kon-iro (紺色) design tokens + light/dark themes — the npm package via
+         jsDelivr, pinned + SRI (same as marked/dompurify below); loads before style.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/kon-iro@0.1.0/dist/kon-iro.css"
+      integrity="sha384-o9csU1CME7agoitVGOs11sq/PqTUZ+X11sGxAimPogB5PSRemGIS3qbzm/AeifJJ"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="style.css" />
 
     <!-- Google Analytics (GA4). Dormant until a Measurement ID is set in
