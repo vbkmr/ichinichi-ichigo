@@ -29,7 +29,7 @@
     <meta name="robots" content="index, follow" />
     <!-- theme-color is set from kon-iro's --kon-bg token by app.js, so the
          browser chrome always matches the active theme (no hardcoded hex) -->
-    <meta name="theme-color" />
+    <meta name="theme-color" content="#0b1430" />
     <link rel="canonical" href="https://vbkmr.github.io/ichinichi-ichigo/" />
 
     <!-- Open Graph (Facebook, Slack, LinkedIn, etc.) -->
@@ -76,12 +76,23 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="style.css" />
+    <script src="theme.js"></script>
 
     <!-- Google Analytics (GA4). Dormant until a Measurement ID is set in
          analytics.js; kept external so the strict CSP (no 'unsafe-inline') allows it. -->
     <script src="analytics.js"></script>
   </head>
   <body>
+    <button
+      id="theme-toggle"
+      class="theme-switch"
+      type="button"
+      role="switch"
+      aria-checked="true"
+      aria-label="Dark theme"
+    >
+      <span class="theme-switch__thumb" aria-hidden="true"></span>
+    </button>
     <main class="site">
       <div class="hero">
         <p class="eyebrow">🍓 一日一語 <span class="sep">·</span> 今日の言葉</p>
