@@ -83,16 +83,20 @@
     <script src="analytics.js"></script>
   </head>
   <body>
-    <button
-      id="theme-toggle"
-      class="theme-switch"
-      type="button"
-      role="switch"
-      aria-checked="true"
-      aria-label="Dark theme"
-    >
-      <span class="theme-switch__thumb" aria-hidden="true"></span>
-    </button>
+    <div class="theme-switch">
+      <span class="theme-switch__icon theme-switch__icon--moon" aria-hidden="true">☾</span>
+      <button
+        id="theme-toggle"
+        class="theme-switch__track"
+        type="button"
+        role="switch"
+        aria-checked="true"
+        aria-label="Dark theme"
+      >
+        <span class="theme-switch__thumb" aria-hidden="true"></span>
+      </button>
+      <span class="theme-switch__icon theme-switch__icon--sun" aria-hidden="true">☀︎</span>
+    </div>
     <main class="site">
       <div class="hero">
         <p class="eyebrow">🍓 一日一語 <span class="sep">·</span> 今日の言葉</p>

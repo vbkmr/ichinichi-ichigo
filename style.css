@@ -228,6 +228,23 @@ body {
   top: clamp(0.85rem, 3vw, 1.4rem);
   right: clamp(0.85rem, 3vw, 1.4rem);
   z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.theme-switch__icon {
+  font-size: 0.82rem;
+  line-height: 1;
+  color: var(--kon-text-muted);
+  transition: opacity var(--kon-motion-fade, 0.25s) ease;
+}
+/* dim the icon for the mode that is NOT active, so the current mode reads clearly */
+.theme-switch:has([aria-checked="true"]) .theme-switch__icon--sun,
+.theme-switch:has([aria-checked="false"]) .theme-switch__icon--moon {
+  opacity: 0.35;
+}
+.theme-switch__track {
+  position: relative;
   width: 2.7rem;
   height: 1.5rem;
   padding: 0;
@@ -237,7 +254,7 @@ body {
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-.theme-switch:focus-visible {
+.theme-switch__track:focus-visible {
   outline: 2px solid var(--kon-focus);
   outline-offset: 3px;
 }
@@ -252,8 +269,8 @@ body {
   transform: translate(0, -50%);
   transition: transform var(--kon-motion-fade, 0.25s) var(--kon-motion-ease, ease);
 }
-/* checked = dark -> thumb left; unchecked = light -> thumb slides right */
-.theme-switch[aria-checked="false"] .theme-switch__thumb {
+/* checked = dark -> thumb left (by the moon); unchecked = light -> thumb right (by the sun) */
+.theme-switch__track[aria-checked="false"] .theme-switch__thumb {
   transform: translate(1.15rem, -50%);
 }
 @media (prefers-reduced-motion: reduce) {
