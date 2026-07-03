@@ -222,7 +222,9 @@ body {
   }
 }
 
-/* light/dark switch — minimal 和 toggle, pinned top-right, all kon-iro tokens */
+/* light/dark switch — minimal 和 toggle, pinned top-right, all kon-iro tokens.
+   月 (moon, dark) and 日 (sun, light) flank the track, set in the site's
+   Shippori Mincho so they read as part of the type rather than as emoji. */
 .theme-switch {
   position: fixed;
   top: clamp(0.85rem, 3vw, 1.4rem);
@@ -230,19 +232,26 @@ body {
   z-index: 10;
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
+  --sw: 0; /* 0 = dark (thumb by 月) · 1 = light (thumb by 日) — mirrors kon-iro */
+}
+/* mirror kon-iro's own resolution so the switch matches the theme at first
+   paint, no JS, no flash: an explicit choice wins, otherwise the OS decides */
+:root[data-theme="washi"] .theme-switch { --sw: 1; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="kon"]):not([data-theme="washi"]) .theme-switch { --sw: 1; }
 }
 .theme-switch__icon {
-  font-size: 0.82rem;
+  font-family: var(--kon-font-jp);
+  font-weight: 500;
+  font-size: 0.9rem;
   line-height: 1;
   color: var(--kon-text-muted);
   transition: opacity var(--kon-motion-fade, 0.25s) ease;
 }
-/* dim the icon for the mode that is NOT active, so the current mode reads clearly */
-.theme-switch:has([aria-checked="true"]) .theme-switch__icon--sun,
-.theme-switch:has([aria-checked="false"]) .theme-switch__icon--moon {
-  opacity: 0.35;
-}
+/* the inactive side dims so the current mode reads at a glance */
+.theme-switch__icon--moon { opacity: calc(1 - var(--sw) * 0.6); }
+.theme-switch__icon--sun  { opacity: calc(0.4 + var(--sw) * 0.6); }
 .theme-switch__track {
   position: relative;
   width: 2.7rem;
@@ -266,12 +275,8 @@ body {
   height: 1.05rem;
   border-radius: 50%;
   background: var(--kon-text-muted);
-  transform: translate(0, -50%);
+  transform: translate(calc(var(--sw) * 1.15rem), -50%);
   transition: transform var(--kon-motion-fade, 0.25s) var(--kon-motion-ease, ease);
-}
-/* checked = dark -> thumb left (by the moon); unchecked = light -> thumb right (by the sun) */
-.theme-switch__track[aria-checked="false"] .theme-switch__thumb {
-  transform: translate(1.15rem, -50%);
 }
 @media (prefers-reduced-motion: reduce) {
   .theme-switch__thumb { transition: none; }
