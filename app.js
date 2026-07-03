@@ -49,25 +49,6 @@ const streak = (() => {
   return s.count;
 })();
 
-// Keep the browser chrome (theme-color) in sync with kon-iro's --kon-bg token,
-// so the value comes straight from the design-token package rather than a
-// hardcoded hex. Re-reads whenever the OS light/dark preference flips.
-const syncThemeColor = () => {
-  const bg = getComputedStyle(document.documentElement)
-    .getPropertyValue("--kon-bg")
-    .trim();
-  if (!bg) return;
-  let m = document.querySelector('meta[name="theme-color"]');
-  if (!m) {
-    m = document.createElement("meta");
-    m.name = "theme-color";
-    document.head.appendChild(m);
-  }
-  m.setAttribute("content", bg);
-};
-syncThemeColor();
-matchMedia("(prefers-color-scheme: light)").addEventListener("change", syncThemeColor);
-
 (async () => {
   const word = $("#word"),
     panel = $("#panel"),

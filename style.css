@@ -221,3 +221,63 @@ body {
     transform: none;
   }
 }
+
+/* light/dark switch — minimal 和 toggle, pinned top-right, all kon-iro tokens.
+   月 (moon, dark) and 日 (sun, light) flank the track, set in the site's
+   Shippori Mincho so they read as part of the type rather than as emoji. */
+.theme-switch {
+  position: fixed;
+  top: clamp(0.85rem, 3vw, 1.4rem);
+  right: clamp(0.85rem, 3vw, 1.4rem);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  --sw: 0; /* 0 = dark (thumb by 月) · 1 = light (thumb by 日) — mirrors kon-iro */
+}
+/* mirror kon-iro's own resolution so the switch matches the theme at first
+   paint, no JS, no flash: an explicit choice wins, otherwise the OS decides */
+:root[data-theme="washi"] .theme-switch { --sw: 1; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="kon"]):not([data-theme="washi"]) .theme-switch { --sw: 1; }
+}
+.theme-switch__icon {
+  font-family: var(--kon-font-jp);
+  font-weight: 500;
+  font-size: 0.9rem;
+  line-height: 1;
+  color: var(--kon-text-muted);
+  transition: opacity var(--kon-motion-fade, 0.25s) ease;
+}
+/* the inactive side dims so the current mode reads at a glance */
+.theme-switch__icon--moon { opacity: calc(1 - var(--sw) * 0.6); }
+.theme-switch__icon--sun  { opacity: calc(0.4 + var(--sw) * 0.6); }
+.theme-switch__track {
+  position: relative;
+  width: 2.7rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 1px solid var(--kon-line);
+  border-radius: 999px;
+  background: var(--kon-surface);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.theme-switch__track:focus-visible {
+  outline: 2px solid var(--kon-focus);
+  outline-offset: 3px;
+}
+.theme-switch__thumb {
+  position: absolute;
+  top: 50%;
+  left: 0.2rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  background: var(--kon-text-muted);
+  transform: translate(calc(var(--sw) * 1.15rem), -50%);
+  transition: transform var(--kon-motion-fade, 0.25s) var(--kon-motion-ease, ease);
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-switch__thumb { transition: none; }
+}
