@@ -27,6 +27,14 @@ sentences, and comparison tables — follows the
 skill (part of the [技市 / waza-ichi](https://github.com/vbkmr/waza-ichi) skill
 marketplace), which was used to write and format the explanations shown here.
 
+## Design & theming
+
+Colour, type, and the light/dark themes come from **[kon-iro (紺色)](https://www.npmjs.com/package/kon-iro)**,
+a small Japanese-traditional (和色) design-token package — `--kon-*` CSS custom
+properties plus `[data-theme]` dark (紺) / light (和紙) themes — loaded from
+jsDelivr (pinned + SRI). A minimal switch in the top-right flips between them
+(月 / 日); with no explicit choice it follows your system appearance.
+
 ## Set up the iPhone widget
 
 1. Install **[Scriptable](https://scriptable.app/)**.
