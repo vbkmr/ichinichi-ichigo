@@ -4,7 +4,11 @@
 class notes. A home-screen widget shows the word of the day; tap it to open the
 website on that word. On the site, tap the word to reveal a full breakdown —
 meaning, kanji, nuance, and example sentences — and refresh or double-tap to
-explore another word.
+explore another word. Swipe the card right (or press →, or use the ✓ button in
+the breakdown) once you've learnt a word: it's marked 既読 and skipped from the
+random rotation, with progress (読了 N/M) shown beside the daily streak. Read
+marks live in the browser's localStorage — per-device, and resettable from the
+site once every word is read.
 
 🔗 **Live site:** https://vbkmr.github.io/ichinichi-ichigo
 

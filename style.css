@@ -54,6 +54,30 @@ body {
   opacity: 0;
   transform: translateY(10px);
   animation: rise 0.55s ease forwards;
+  touch-action: pan-y; /* the page keeps vertical scroll; horizontal drags feed the swipe */
+}
+/* swipe states — the rise animation's `forwards` fill outranks inline styles,
+   so each state turns it off before JS drives transform/opacity directly.
+   .risen parks the finished animation; .dragging follows the pointer raw;
+   .flying/.springing transition off-screen or back to rest. */
+.word.risen,
+.word.dragging,
+.word.flying,
+.word.springing {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+.word.dragging {
+  transition: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.word.flying,
+.word.springing {
+  transition:
+    transform 0.22s ease,
+    opacity 0.22s ease;
 }
 .word:focus-visible {
   outline: 2px solid var(--kon-focus);
@@ -87,6 +111,27 @@ body {
 .panel .card-links a:focus-visible span {
   border-bottom-color: currentColor;
 }
+/* the non-gesture way to mark a word read, at the foot of the panel */
+.panel .mark-read {
+  margin-top: 1.4rem;
+  width: 100%;
+  font-family: var(--kon-font-mono);
+  font-size: 0.82rem;
+  color: var(--kon-success);
+  background: none;
+  border: 1px dashed var(--kon-line);
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+}
+.panel .mark-read:hover,
+.panel .mark-read:focus-visible {
+  border-color: var(--kon-success);
+}
+.panel .mark-read:focus-visible {
+  outline: 2px solid var(--kon-focus);
+  outline-offset: 2px;
+}
 .hint {
   font-family: var(--kon-font-mono);
   color: var(--kon-text-muted);
@@ -99,6 +144,78 @@ body {
   font-size: 0.72rem;
   letter-spacing: 0.04em;
   margin: 1.4rem 0 0;
+}
+
+/* shown only in the all-words-read state */
+.reset-read {
+  margin-top: 1.4rem;
+  font-family: var(--kon-font-mono);
+  font-size: 0.78rem;
+  color: var(--kon-link);
+  background: none;
+  border: 1px solid var(--kon-line);
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  cursor: pointer;
+}
+.reset-read:hover,
+.reset-read:focus-visible {
+  border-color: var(--kon-link);
+}
+.reset-read:focus-visible {
+  outline: 2px solid var(--kon-focus);
+  outline-offset: 3px;
+}
+
+/* 既読 confirmation — a small pill above the bottom edge, with inline undo.
+   visibility (not just opacity) so the hidden undo button can't take focus. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: clamp(1.2rem, 5vw, 2.4rem);
+  transform: translate(-50%, 8px);
+  z-index: 20;
+  max-width: min(90vw, 480px);
+  font-family: var(--kon-font-mono);
+  font-size: 0.8rem;
+  color: var(--kon-text);
+  background: var(--kon-surface-raised);
+  border: 1px solid var(--kon-line);
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0s linear 0.25s;
+}
+.toast.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0s;
+}
+.toast button {
+  font: inherit;
+  color: var(--kon-link);
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-left: 0.8rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.toast button:focus-visible {
+  outline: 2px solid var(--kon-focus);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 /* the reveal — raised panel rendering the enrichment markdown */
@@ -219,6 +336,12 @@ body {
     animation: none;
     opacity: 1;
     transform: none;
+  }
+  /* app.js already skips the fly-off; this snaps the spring-back + toast too */
+  .word.flying,
+  .word.springing,
+  .toast {
+    transition: none;
   }
 }
 
