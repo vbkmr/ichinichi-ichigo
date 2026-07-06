@@ -27,20 +27,12 @@ sentences, and comparison tables — follows the
 skill (part of the [技市 / waza-ichi](https://github.com/vbkmr/waza-ichi) skill
 marketplace), which was used to write and format the explanations shown here.
 
-## Design tokens: kon-iro (紺色)
+## Design tokens
 
-The site's colours come from **[kon-iro](https://github.com/vbkmr/kon-iro)**, a
-Japanese-traditional (和色) design theme published as design tokens — an
-indigo-grounded dark theme and a washi-paper (和紙) light theme. The palette
-was originally extracted *from* this project, then adopted back as a package.
-
-- `index.html` loads the pinned [`kon-iro`](https://www.npmjs.com/package/kon-iro)
-  npm package from jsDelivr (with an SRI hash), just like the site's other
-  dependencies.
-- `style.css` defines no colours of its own — it only consumes kon-iro's
-  semantic CSS variables (`--kon-bg`, `--kon-text`, `--kon-accent`, …).
-- Light/dark follows the OS `prefers-color-scheme`, and the browser
-  `theme-color` is derived from the resolved `--kon-bg` token at runtime.
+All colours come from **[kon-iro](https://github.com/vbkmr/kon-iro)** (紺色), a
+Japanese-traditional design theme with indigo dark and washi-paper light modes,
+loaded as an npm package via jsDelivr. `style.css` only consumes its semantic
+`--kon-*` variables; light/dark follows the OS `prefers-color-scheme`.
 
 ## Set up the iPhone widget
 
