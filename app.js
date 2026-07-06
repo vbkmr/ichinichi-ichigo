@@ -8,7 +8,7 @@
 //   random rotation. Deep-links still show their word even when read.
 const $ = (s) => document.querySelector(s);
 const sortById = (a, b) => a.id.localeCompare(b.id);
-const HINT_CLOSED = "(tap to reveal · double-tap for a new word · swipe right for read)";
+const HINT_CLOSED = "(tap to reveal · double-tap for a new word · swipe right to mark read)";
 // external links shown at the foot of the revealed card (edit / reorder freely)
 const CARD_LINKS = [
   { label: "🔊 pronunciation (Forvo)", site: "Forvo", url: (w) => `https://forvo.com/word/${encodeURIComponent(w)}/#ja` },
