@@ -29,10 +29,15 @@ marketplace), which was used to write and format the explanations shown here.
 
 ## Design tokens
 
-All colours come from **[kon-iro](https://github.com/vbkmr/kon-iro)** (紺色), a
-Japanese-traditional design theme with indigo dark and washi-paper light modes,
-loaded as an npm package via jsDelivr. `style.css` only consumes its semantic
-`--kon-*` variables; light/dark follows the OS `prefers-color-scheme`.
+- All colours come from **[kon-iro](https://github.com/vbkmr/kon-iro)** (紺色),
+  a Japanese-traditional design theme.
+- Loaded as an npm package via jsDelivr.
+- `style.css` only consumes its semantic `--kon-*` variables.
+- Light/dark follows the OS `prefers-color-scheme`.
+
+| 紺 dark | 和紙 light |
+| ------- | ---------- |
+| ![kon dark theme](https://raw.githubusercontent.com/vbkmr/kon-iro/main/docs/screenshots/kon-dark.png) | ![washi light theme](https://raw.githubusercontent.com/vbkmr/kon-iro/main/docs/screenshots/washi-light.png) |
 
 ## Set up the iPhone widget
 
