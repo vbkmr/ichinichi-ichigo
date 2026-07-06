@@ -144,6 +144,7 @@ body {
   font-size: 0.72rem;
   letter-spacing: 0.04em;
   margin: 1.4rem 0 0;
+  white-space: pre-line; /* streak and 読了 progress render on their own lines */
 }
 
 /* shown only in the all-words-read state */
