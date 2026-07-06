@@ -126,7 +126,7 @@ const readStore = (() => {
   };
 
   const renderMeta = () => {
-    meta.textContent = `🔥 ${streak} 日連続\n読了 ${readCount()}/${index.length}`;
+    meta.textContent = `🔥 ${streak} 日連続\n(読了 ${readCount()}/${index.length})`;
   };
 
   function fold() {
