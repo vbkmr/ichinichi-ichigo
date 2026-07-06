@@ -102,11 +102,17 @@
         <p class="eyebrow">🍓 一日一語 <span class="sep">·</span> 今日の言葉</p>
         <button id="word" class="word" aria-expanded="false" aria-controls="panel"></button>
         <p id="reading" class="reading"></p>
-        <p id="hint" class="hint">tap to reveal · double-tap for a new word</p>
+        <p id="hint" class="hint">(tap to reveal · double-tap for a new word · swipe right to mark read)</p>
         <section id="panel" class="panel hidden" aria-live="polite"></section>
         <p id="meta" class="meta"></p>
+        <!-- appears only when every word has been swiped away -->
+        <button id="reset-read" class="reset-read" type="button" hidden>
+          もう一度最初から — reset read words
+        </button>
       </div>
     </main>
+    <!-- confirmation + undo after a word is marked read (swipe / → / ✓) -->
+    <div id="toast" class="toast" role="status"></div>
     <!-- Pinned + SRI: the browser refuses these files if their bytes don't
          match the hash, so a tampered CDN response can't execute. -->
     <script
