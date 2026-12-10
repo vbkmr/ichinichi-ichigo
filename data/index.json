@@ -6,6 +6,12 @@
     "meaning": "money, currency, coinage (as an economic/conceptual unit)"
   },
   {
+    "id": "01bb1c17",
+    "word": "事象",
+    "reading": "じしょう, jishō",
+    "meaning": "phenomenon, event, occurrence (formal/technical)"
+  },
+  {
     "id": "01cea78a",
     "word": "弊害",
     "reading": "heigai",
@@ -36,6 +42,12 @@
     "meaning": "Still, yet, furthermore, in addition, by the way"
   },
   {
+    "id": "0450af3e",
+    "word": "当惑",
+    "reading": "とうわく, tōwaku",
+    "meaning": "bewilderment, perplexity, embarrassment"
+  },
+  {
     "id": "0459b2d5",
     "word": "海藻",
     "reading": "kaisō",
@@ -46,6 +58,12 @@
     "word": "それゆえに",
     "reading": "それゆえに",
     "meaning": "therefore, for that reason, consequently, hence"
+  },
+  {
+    "id": "0661b7f6",
+    "word": "悔しい",
+    "reading": "くやしい, kuyashii",
+    "meaning": "frustrating, galling, mortifying (feeling of regret at losing or failing)"
   },
   {
     "id": "066b3377",
@@ -66,6 +84,18 @@
     "meaning": "(1) there's no need to ~; it's not necessary to ~; (2) to not match up to ~; to fall short of ~"
   },
   {
+    "id": "06ffabdc",
+    "word": "犯罪",
+    "reading": "はんざい, hanzai",
+    "meaning": "crime, offence"
+  },
+  {
+    "id": "0874fc41",
+    "word": "遂げる",
+    "reading": "とげる, togeru",
+    "meaning": "to accomplish, achieve, attain; to undergo (change)"
+  },
+  {
     "id": "08891405",
     "word": "～がたい",
     "reading": "gatai",
@@ -78,10 +108,22 @@
     "meaning": "common sense, common knowledge, social common sense (what any reasonable member of society is expected to know or do)"
   },
   {
+    "id": "0a2f8d1f",
+    "word": "鋭い",
+    "reading": "するどい, surudoi",
+    "meaning": "sharp, pointed; keen, perceptive; acute (pain)"
+  },
+  {
     "id": "0a4f2ecb",
     "word": "重量",
     "reading": "jūryō",
     "meaning": "Weight, heaviness"
+  },
+  {
+    "id": "0b6df44a",
+    "word": "紙面・誌面",
+    "reading": "しめん, shimen",
+    "meaning": "(newspaper) page space, the pages of a newspaper (紙面) / of a magazine (誌面)"
   },
   {
     "id": "0bb5617f",
@@ -90,10 +132,28 @@
     "meaning": "Balance, equilibrium, harmony, match, compatibility"
   },
   {
+    "id": "0cc3a797",
+    "word": "文庫本",
+    "reading": "ぶんこぼん, bunkobon",
+    "meaning": "bunkobon — small-format paperback book"
+  },
+  {
+    "id": "0d4a6a72",
+    "word": "状況",
+    "reading": "じょうきょう, jōkyō",
+    "meaning": "situation, circumstances, state of affairs"
+  },
+  {
     "id": "0d9e5973",
     "word": "監禁",
     "reading": "kankin",
     "meaning": "Confinement, detention, imprisonment, unlawful restraint"
+  },
+  {
+    "id": "0da88bcb",
+    "word": "歩む",
+    "reading": "あゆむ, ayumu",
+    "meaning": "to walk; to follow (a path in life), to proceed"
   },
   {
     "id": "0fe26d17",
@@ -102,10 +162,46 @@
     "meaning": "Fragment, piece, bit, shard"
   },
   {
+    "id": "106dd276",
+    "word": "好奇心",
+    "reading": "こうきしん, kōkishin",
+    "meaning": "curiosity"
+  },
+  {
+    "id": "121e6e0e",
+    "word": "希少価値",
+    "reading": "きしょうかち, kishō kachi",
+    "meaning": "scarcity value, rarity value"
+  },
+  {
+    "id": "1236c447",
+    "word": "師匠",
+    "reading": "ししょう, shishō",
+    "meaning": "master, teacher (of a traditional art or craft), mentor"
+  },
+  {
+    "id": "1289b8a7",
+    "word": "以来",
+    "reading": "いらい, irai",
+    "meaning": "since; ever since"
+  },
+  {
+    "id": "12f4fc53",
+    "word": "やはり",
+    "reading": "やはり／やっぱり, yahari / yappari",
+    "meaning": "as expected; after all; still; also"
+  },
+  {
     "id": "131a7f87",
     "word": "配慮",
     "reading": "はいりょ",
     "meaning": "consideration, thoughtfulness, care, concern (actively giving thought to others' needs or a situation's sensitivities)"
+  },
+  {
+    "id": "1417b69c",
+    "word": "厳しい",
+    "reading": "きびしい, kibishii",
+    "meaning": "strict, severe, harsh; tough, difficult"
   },
   {
     "id": "14dd73a9",
@@ -120,10 +216,22 @@
     "meaning": "Myth, mythology, legend (involving gods)"
   },
   {
+    "id": "1573e402",
+    "word": "優越感・劣等感",
+    "reading": "ゆうえつかん・れっとうかん, yūetsukan / rettōkan",
+    "meaning": "sense of superiority / inferiority complex"
+  },
+  {
     "id": "1637a4bc",
     "word": "雇用主",
     "reading": "こようぬし",
     "meaning": "employer — the person or organization that hires and pays workers"
+  },
+  {
+    "id": "16f0de8a",
+    "word": "貴族",
+    "reading": "きぞく, kizoku",
+    "meaning": "aristocracy, nobility, noble(man)"
   },
   {
     "id": "175e13f2",
@@ -136,6 +244,12 @@
     "word": "潮干狩り",
     "reading": "shiohigari",
     "meaning": "Clamming, shellfish gathering at low tide"
+  },
+  {
+    "id": "1836a2a3",
+    "word": "掴む",
+    "reading": "つかむ, tsukamu",
+    "meaning": "to grab, grasp, seize; to grasp (an idea); to win (hearts)"
   },
   {
     "id": "18390b3b",
@@ -154,6 +268,12 @@
     "word": "表す",
     "reading": "あらわす",
     "meaning": "to express, to represent, to signify, to stand for"
+  },
+  {
+    "id": "186b77bc",
+    "word": "乱雑",
+    "reading": "らんざつ, ranzatsu",
+    "meaning": "disorderly, messy, untidy, jumbled"
   },
   {
     "id": "18afc43a",
@@ -180,10 +300,28 @@
     "meaning": "emperor, sovereign of an empire"
   },
   {
+    "id": "1a3a8b35",
+    "word": "謙虚",
+    "reading": "けんきょ, kenkyo",
+    "meaning": "modest, humble"
+  },
+  {
     "id": "1a681e88",
     "word": "配列",
     "reading": "はいれつ",
     "meaning": "arrangement, ordering, sequence; also array (in computing/programming)"
+  },
+  {
+    "id": "1a976a6f",
+    "word": "同僚",
+    "reading": "どうりょう, dōryō",
+    "meaning": "colleague, co-worker"
+  },
+  {
+    "id": "1aa946ec",
+    "word": "触発",
+    "reading": "しょくはつ, shokuhatsu",
+    "meaning": "being inspired/stimulated (by); triggering, detonation on contact"
   },
   {
     "id": "1bf44ebe",
@@ -192,10 +330,28 @@
     "meaning": "Interest, concern, attention"
   },
   {
+    "id": "1c37f0fb",
+    "word": "遷都",
+    "reading": "せんと, sento",
+    "meaning": "transfer of the capital"
+  },
+  {
+    "id": "1c514dae",
+    "word": "過程",
+    "reading": "かてい, katei",
+    "meaning": "process, course (of development)"
+  },
+  {
     "id": "1c95519b",
     "word": "抜群",
     "reading": "batsugun",
     "meaning": "Outstanding, exceptional, preeminent, excellent"
+  },
+  {
+    "id": "1ec74329",
+    "word": "勢力",
+    "reading": "せいりょく, seiryoku",
+    "meaning": "influence, power, force; faction"
   },
   {
     "id": "1ee90bfd",
@@ -204,16 +360,40 @@
     "meaning": "a competition to acquire/secure something; an acquisition race; a battle to win (talent, customers, market share, votes, etc.)"
   },
   {
+    "id": "1f8c29c0",
+    "word": "交流",
+    "reading": "こうりゅう, kōryū",
+    "meaning": "exchange, interaction, interchange; alternating current"
+  },
+  {
     "id": "208e6575",
     "word": "厄介",
     "reading": "やっかい",
     "meaning": "troublesome, burdensome, annoying; a hassle, a nuisance; being in someone's care"
   },
   {
+    "id": "2135ca5d",
+    "word": "語彙",
+    "reading": "ごい, goi",
+    "meaning": "vocabulary"
+  },
+  {
+    "id": "21687810",
+    "word": "強弱",
+    "reading": "きょうじゃく, kyōjaku",
+    "meaning": "strength and weakness, intensity, dynamics (of sound)"
+  },
+  {
     "id": "21afc9f5",
     "word": "感化",
     "reading": "kanka",
     "meaning": "Influence, inspiration, being influenced"
+  },
+  {
+    "id": "222ecb00",
+    "word": "〜つつも",
+    "reading": "つつも, tsutsu mo",
+    "meaning": "while / although (doing something) — contrast between an action and a feeling or result"
   },
   {
     "id": "22678fcf",
@@ -226,6 +406,12 @@
     "word": "観点",
     "reading": "かんてん",
     "meaning": "viewpoint, perspective, standpoint, angle"
+  },
+  {
+    "id": "233be7a7",
+    "word": "理屈っぽい",
+    "reading": "りくつっぽい, rikutsuppoi",
+    "meaning": "argumentative, over-logical, always reasoning things out"
   },
   {
     "id": "236dc527",
@@ -246,6 +432,24 @@
     "meaning": "affirmation, approval, acknowledgment (that something is true or valid)"
   },
   {
+    "id": "240a37ce",
+    "word": "伝播",
+    "reading": "でんぱ, denpa",
+    "meaning": "propagation, spread, transmission (of waves, culture, information)"
+  },
+  {
+    "id": "2473ddbf",
+    "word": "畑",
+    "reading": "はたけ, hatake",
+    "meaning": "(dry) field, farm field; one's field of expertise"
+  },
+  {
+    "id": "2506fe3a",
+    "word": "汽船",
+    "reading": "きせん, kisen",
+    "meaning": "steamship, steamer"
+  },
+  {
     "id": "2551d293",
     "word": "紛れもなく",
     "reading": "magiremonaku",
@@ -256,6 +460,12 @@
     "word": "要素",
     "reading": "ようそ",
     "meaning": "element, component, factor, constituent (one of the essential parts that make up a whole)"
+  },
+  {
+    "id": "25becf93",
+    "word": "姿",
+    "reading": "すがた, sugata",
+    "meaning": "figure, form, appearance; state, condition"
   },
   {
     "id": "25c7eb88",
@@ -270,10 +480,28 @@
     "meaning": "a hopeless attempt, a desperate endeavor, a futile undertaking"
   },
   {
+    "id": "25fcdc88",
+    "word": "情け",
+    "reading": "なさけ, nasake",
+    "meaning": "compassion, sympathy, mercy, kindness"
+  },
+  {
+    "id": "265eb2fe",
+    "word": "交換",
+    "reading": "こうかん, kōkan",
+    "meaning": "exchange, swap, replacement"
+  },
+  {
     "id": "26bcd469",
     "word": "対立",
     "reading": "tairitsu",
     "meaning": "Confrontation, opposition, conflict, rivalry"
+  },
+  {
+    "id": "27153db7",
+    "word": "用いる",
+    "reading": "もちいる, mochiiru",
+    "meaning": "to use, employ, adopt"
   },
   {
     "id": "28ff5ffe",
@@ -286,6 +514,12 @@
     "word": "やがて",
     "reading": "yagate",
     "meaning": "Before long, soon, eventually, presently, in due course"
+  },
+  {
+    "id": "2a0533f8",
+    "word": "規則",
+    "reading": "きそく, kisoku",
+    "meaning": "rule, regulation"
   },
   {
     "id": "2a1fd8af",
@@ -342,10 +576,28 @@
     "meaning": "To be bustling, to be lively, to prosper, to thrive"
   },
   {
+    "id": "2bd341c6",
+    "word": "隔て",
+    "reading": "へだて, hedate",
+    "meaning": "partition, barrier; distance, distinction (between people)"
+  },
+  {
     "id": "2c9b41f8",
     "word": "極貧層",
     "reading": "ごくひんそう, gokuhinsō",
     "meaning": "the extremely poor, the destitute class, people living in extreme poverty"
+  },
+  {
+    "id": "2cde85e3",
+    "word": "認識",
+    "reading": "にんしき, ninshiki",
+    "meaning": "recognition, awareness, understanding, perception"
+  },
+  {
+    "id": "2e679424",
+    "word": "思考",
+    "reading": "しこう, shikō",
+    "meaning": "thinking, thought"
   },
   {
     "id": "2e8f4776",
@@ -354,10 +606,28 @@
     "meaning": "Writer, author (of this article/text)"
   },
   {
+    "id": "2ea2356f",
+    "word": "〜如く",
+    "reading": "ごとく, gotoku",
+    "meaning": "like, as, as if (literary)"
+  },
+  {
     "id": "2fadf942",
     "word": "嵩張る",
     "reading": "かさばる, kasabaru",
     "meaning": "to be bulky, to take up space, to be cumbersome (in volume)"
+  },
+  {
+    "id": "31743247",
+    "word": "整理整頓",
+    "reading": "せいりせいとん, seiri seiton",
+    "meaning": "putting things in order and keeping them tidy"
+  },
+  {
+    "id": "3301267d",
+    "word": "自給自足",
+    "reading": "じきゅうじそく, jikyū jisoku",
+    "meaning": "self-sufficiency (producing what you need yourself)"
   },
   {
     "id": "33653488",
@@ -366,16 +636,40 @@
     "meaning": "facility, institution, establishment (a place built for a purpose)"
   },
   {
+    "id": "3381b6d7",
+    "word": "処罰",
+    "reading": "しょばつ, shobatsu",
+    "meaning": "punishment, penalty"
+  },
+  {
     "id": "34129b35",
     "word": "もはや",
     "reading": "mohaya",
     "meaning": "Already, no longer, now, by now, at this point"
   },
   {
+    "id": "3511a342",
+    "word": "散り敷く",
+    "reading": "ちりしく, chirishiku",
+    "meaning": "(leaves, petals) to fall and carpet the ground"
+  },
+  {
     "id": "35a9a0a2",
     "word": "発展途上国",
     "reading": "はってんとじょうこく, hattentojōkoku",
     "meaning": "developing country, developing nation"
+  },
+  {
+    "id": "35fbfddd",
+    "word": "紋切り型",
+    "reading": "もんきりがた, monkirigata",
+    "meaning": "stereotyped, cliched, formulaic"
+  },
+  {
+    "id": "36a9f510",
+    "word": "学問",
+    "reading": "がくもん, gakumon",
+    "meaning": "learning, scholarship, academic study"
   },
   {
     "id": "37702180",
@@ -390,10 +684,58 @@
     "meaning": "to be worth ~ing, to be sufficient/enough to ~, to deserve ~"
   },
   {
+    "id": "387e13ae",
+    "word": "平衡",
+    "reading": "へいこう, heikō",
+    "meaning": "balance, equilibrium"
+  },
+  {
+    "id": "38eb3196",
+    "word": "寄席",
+    "reading": "よせ, yose",
+    "meaning": "yose — a traditional variety theatre (for rakugo etc.)"
+  },
+  {
+    "id": "392793c2",
+    "word": "物々交換",
+    "reading": "ぶつぶつこうかん, butsubutsu kōkan",
+    "meaning": "barter"
+  },
+  {
+    "id": "3929af84",
+    "word": "伝統的",
+    "reading": "でんとうてき, dentōteki",
+    "meaning": "traditional"
+  },
+  {
+    "id": "3a06d862",
+    "word": "襲う",
+    "reading": "おそう, osou",
+    "meaning": "to attack, assail; (disaster, feeling) to strike"
+  },
+  {
+    "id": "3a32a92c",
+    "word": "右利き・左利き",
+    "reading": "みぎきき・ひだりきき, migikiki / hidarikiki",
+    "meaning": "right-handed / left-handed (person)"
+  },
+  {
+    "id": "3aa88551",
+    "word": "何気なく",
+    "reading": "なにげなく, nanigenaku",
+    "meaning": "casually, without thinking, nonchalantly"
+  },
+  {
     "id": "3af50a52",
     "word": "道徳教育",
     "reading": "dōtoku kyōiku",
     "meaning": "Moral education, ethics education, character education"
+  },
+  {
+    "id": "3c902b64",
+    "word": "攻略",
+    "reading": "こうりゃく, kōryaku",
+    "meaning": "capture (of a position); conquering, beating (a game, a challenge); strategy guide"
   },
   {
     "id": "3ce3494f",
@@ -412,6 +754,18 @@
     "word": "自明",
     "reading": "jimei",
     "meaning": "Self-evident, obvious, axiomatic, clear"
+  },
+  {
+    "id": "3eb36368",
+    "word": "多彩",
+    "reading": "たさい, tasai",
+    "meaning": "diverse, varied, colourful; multi-talented"
+  },
+  {
+    "id": "3ebf34bf",
+    "word": "救う",
+    "reading": "すくう, sukuu",
+    "meaning": "to rescue, save, help"
   },
   {
     "id": "3ef9d19f",
@@ -444,6 +798,24 @@
     "meaning": "destruction, demolition, breaking down"
   },
   {
+    "id": "3f842795",
+    "word": "一貫",
+    "reading": "いっかん, ikkan",
+    "meaning": "consistency, coherence; integrated (system)"
+  },
+  {
+    "id": "3fb276a2",
+    "word": "原理",
+    "reading": "げんり, genri",
+    "meaning": "principle, fundamental law, theory (of how something works)"
+  },
+  {
+    "id": "3fd22e50",
+    "word": "庶民",
+    "reading": "しょみん, shomin",
+    "meaning": "ordinary people, the common people, the masses"
+  },
+  {
     "id": "3fe1cb18",
     "word": "有罪",
     "reading": "yūzai",
@@ -468,6 +840,12 @@
     "meaning": "Fatigue, exhaustion, weariness"
   },
   {
+    "id": "40b41819",
+    "word": "並",
+    "reading": "なみ, nami",
+    "meaning": "ordinary, average, common; (food) regular grade"
+  },
+  {
     "id": "40b9d4d7",
     "word": "外貨",
     "reading": "がいか, gaika",
@@ -478,6 +856,18 @@
     "word": "建設",
     "reading": "けんせつ, kensetsu",
     "meaning": "construction, building (of structures); building up (figuratively)"
+  },
+  {
+    "id": "417742ed",
+    "word": "発端",
+    "reading": "ほったん, hottan",
+    "meaning": "origin, beginning, starting point (of an event or incident)"
+  },
+  {
+    "id": "41b43688",
+    "word": "絵画",
+    "reading": "かいが, kaiga",
+    "meaning": "painting, picture (as art)"
   },
   {
     "id": "41d5e0b8",
@@ -492,16 +882,40 @@
     "meaning": "Far from, let alone, not to mention, on the contrary"
   },
   {
+    "id": "427c4893",
+    "word": "誘惑",
+    "reading": "ゆうわく, yūwaku",
+    "meaning": "temptation, seduction, lure"
+  },
+  {
     "id": "43409e7f",
     "word": "相違",
     "reading": "sōi",
     "meaning": "Difference, discrepancy, variation"
   },
   {
+    "id": "43a60178",
+    "word": "豊富",
+    "reading": "ほうふ, hōfu",
+    "meaning": "abundant, plentiful, rich (in)"
+  },
+  {
     "id": "441d1140",
     "word": "統括",
     "reading": "とうかつ",
     "meaning": "overall control, general supervision, oversight, integration (of multiple elements under one authority)"
+  },
+  {
+    "id": "44332b7f",
+    "word": "恐怖",
+    "reading": "きょうふ, kyōfu",
+    "meaning": "fear, terror, dread"
+  },
+  {
+    "id": "44a45807",
+    "word": "〜なり〜なり",
+    "reading": "なり〜なり, nari ~ nari",
+    "meaning": "either… or… / … or something (suggesting options for action)"
   },
   {
     "id": "44ac5e00",
@@ -516,10 +930,22 @@
     "meaning": "To be impatient, to be anxious, to be flustered, to be in a hurry"
   },
   {
+    "id": "456d8a7f",
+    "word": "ありったけ",
+    "reading": "ありったけ, arittake",
+    "meaning": "all there is, every last bit, as much as possible"
+  },
+  {
     "id": "45d3dd14",
     "word": "善良",
     "reading": "zenryou",
     "meaning": "Good-natured, virtuous, honest and gentle in character"
+  },
+  {
+    "id": "45d8101e",
+    "word": "適切",
+    "reading": "てきせつ, tekisetsu",
+    "meaning": "appropriate, proper, suitable"
   },
   {
     "id": "46155c22",
@@ -538,6 +964,30 @@
     "word": "還元",
     "reading": "かんげん",
     "meaning": "returning to an original state, giving back, restoration; also reduction (in chemistry — the opposite of oxidation)"
+  },
+  {
+    "id": "466dcbb9",
+    "word": "事情",
+    "reading": "じじょう, jijō",
+    "meaning": "circumstances, situation, reasons"
+  },
+  {
+    "id": "468b1106",
+    "word": "衰退",
+    "reading": "すいたい, suitai",
+    "meaning": "decline, decay, waning"
+  },
+  {
+    "id": "46bb23ab",
+    "word": "聴取",
+    "reading": "ちょうしゅ, chōshu",
+    "meaning": "hearing, questioning (by police etc.); listening (to radio)"
+  },
+  {
+    "id": "46d4c429",
+    "word": "平均寿命",
+    "reading": "へいきんじゅみょう, heikin jumyō",
+    "meaning": "average life expectancy"
   },
   {
     "id": "47003ab2",
@@ -564,6 +1014,24 @@
     "meaning": "Duty, obligation, responsibility, mission"
   },
   {
+    "id": "48276de2",
+    "word": "言霊",
+    "reading": "ことだま, kotodama",
+    "meaning": "kotodama — the spiritual power believed to dwell in words"
+  },
+  {
+    "id": "48579c6f",
+    "word": "構造 v/s 創造",
+    "reading": "こうぞう / そうぞう, kōzō / sōzō",
+    "meaning": "structure v/s creation"
+  },
+  {
+    "id": "48c71d82",
+    "word": "属する・無所属",
+    "reading": "ぞくする・むしょぞく, zoku suru / mushozoku",
+    "meaning": "to belong to, be affiliated with / unaffiliated, independent"
+  },
+  {
     "id": "4918d3a4",
     "word": "蓄積",
     "reading": "chikuseki",
@@ -574,6 +1042,12 @@
     "word": "格好",
     "reading": "kakkou",
     "meaning": "Appearance, shape, form; style, outfit; suitable, proper"
+  },
+  {
+    "id": "49f86a08",
+    "word": "指示",
+    "reading": "しじ, shiji",
+    "meaning": "instruction, direction, order; indication"
   },
   {
     "id": "4a0921b2",
@@ -588,6 +1062,18 @@
     "meaning": "To brave, to defy, to risk; to violate, to desecrate; to afflict (disease)"
   },
   {
+    "id": "4abab4b1",
+    "word": "基盤",
+    "reading": "きばん, kiban",
+    "meaning": "foundation, base, basis, infrastructure"
+  },
+  {
+    "id": "4b32aea9",
+    "word": "略",
+    "reading": "りゃく, ryaku",
+    "meaning": "abbreviation, omission; outline"
+  },
+  {
     "id": "4b446479",
     "word": "因果関係",
     "reading": "いんがかんけい",
@@ -600,10 +1086,58 @@
     "meaning": "to be limited to ~, to stop/remain at ~, to be confined to ~"
   },
   {
+    "id": "4c41ca43",
+    "word": "肝臓",
+    "reading": "かんぞう, kanzō",
+    "meaning": "liver"
+  },
+  {
+    "id": "4ce36f1f",
+    "word": "上演",
+    "reading": "じょうえん, jōen",
+    "meaning": "performance, staging (of a play)"
+  },
+  {
+    "id": "4e68bb4b",
+    "word": "鑑賞",
+    "reading": "かんしょう, kanshō",
+    "meaning": "appreciation (of art, music, film)"
+  },
+  {
+    "id": "4f36fca2",
+    "word": "乱れる・乱す",
+    "reading": "みだれる・みだす, midareru / midasu",
+    "meaning": "to be disordered, disturbed / to throw into disorder, disturb"
+  },
+  {
+    "id": "4fe35723",
+    "word": "独特",
+    "reading": "どくとく, dokutoku",
+    "meaning": "unique, peculiar, characteristic (of)"
+  },
+  {
+    "id": "50ac39e5",
+    "word": "散らかる",
+    "reading": "ちらかる, chirakaru",
+    "meaning": "to be scattered around, be messy/cluttered"
+  },
+  {
     "id": "5118f642",
     "word": "実証",
     "reading": "じっしょう",
     "meaning": "empirical proof, demonstration, verification, substantiation (proving something through evidence or experiment)"
+  },
+  {
+    "id": "520a3bfd",
+    "word": "取捨選択",
+    "reading": "しゅしゃせんたく, shusha sentaku",
+    "meaning": "choosing what to keep and what to discard; selection"
+  },
+  {
+    "id": "52dd356f",
+    "word": "迫る",
+    "reading": "せまる, semaru",
+    "meaning": "to approach, draw near; to press (someone) for, urge"
   },
   {
     "id": "53068260",
@@ -618,10 +1152,58 @@
     "meaning": "composition, structure, configuration, makeup, organization (the way parts are put together to form a whole)"
   },
   {
+    "id": "568953fc",
+    "word": "余裕",
+    "reading": "よゆう, yoyū",
+    "meaning": "leeway, margin, room to spare; composure"
+  },
+  {
+    "id": "56b7a90d",
+    "word": "統計",
+    "reading": "とうけい, tōkei",
+    "meaning": "statistics"
+  },
+  {
+    "id": "57208f03",
+    "word": "調和",
+    "reading": "ちょうわ, chōwa",
+    "meaning": "harmony, balance"
+  },
+  {
+    "id": "57715dd8",
+    "word": "頻度",
+    "reading": "ひんど, hindo",
+    "meaning": "frequency"
+  },
+  {
+    "id": "59ad49fb",
+    "word": "手間を省く",
+    "reading": "てまをはぶく, tema o habuku",
+    "meaning": "to save trouble, cut out unnecessary work"
+  },
+  {
     "id": "5a236e3b",
     "word": "しなやか",
     "reading": "shinayaka",
     "meaning": "Supple, flexible, lithe, graceful"
+  },
+  {
+    "id": "5a6fb8b9",
+    "word": "ゆすり",
+    "reading": "ゆすり, yusuri",
+    "meaning": "extortion, blackmail; a blackmailer"
+  },
+  {
+    "id": "5bc6ec98",
+    "word": "生鮮食料品",
+    "reading": "せいせんしょくりょうひん, seisen shokuryōhin",
+    "meaning": "perishable food, fresh food"
+  },
+  {
+    "id": "5c1626ab",
+    "word": "模範",
+    "reading": "もはん, mohan",
+    "meaning": "model, example, exemplar"
   },
   {
     "id": "5c8f66fa",
@@ -636,10 +1218,28 @@
     "meaning": "administration (of medicine/drugs), dosing, giving (medication to a patient)"
   },
   {
+    "id": "5cdd565c",
+    "word": "商品 v/s 製品",
+    "reading": "しょうひん / せいひん, shōhin / seihin",
+    "meaning": "merchandise, goods for sale v/s manufactured product"
+  },
+  {
+    "id": "5d0cc64e",
+    "word": "誤り",
+    "reading": "あやまり, ayamari",
+    "meaning": "error, mistake"
+  },
+  {
     "id": "5d3a32ce",
     "word": "非難を浴びる",
     "reading": "hinan wo abiru",
     "meaning": "To face criticism, to be showered with blame, to come under fire"
+  },
+  {
+    "id": "5d8a07e0",
+    "word": "気候",
+    "reading": "きこう, kikō",
+    "meaning": "climate"
   },
   {
     "id": "5ddc4dd4",
@@ -648,10 +1248,40 @@
     "meaning": "custom, convention, established practice, usage (a behavior or rule that has become settled through long repetition in a society or group)"
   },
   {
+    "id": "5e4c292c",
+    "word": "大統領",
+    "reading": "だいとうりょう, daitōryō",
+    "meaning": "president (of a country)"
+  },
+  {
+    "id": "5f26d15c",
+    "word": "文明",
+    "reading": "ぶんめい, bunmei",
+    "meaning": "civilization"
+  },
+  {
+    "id": "5f8342b4",
+    "word": "一層",
+    "reading": "いっそう, issō",
+    "meaning": "(even) more, all the more; one layer/storey"
+  },
+  {
     "id": "5fb53c92",
     "word": "推定",
     "reading": "suitei",
     "meaning": "Estimation, presumption, inference"
+  },
+  {
+    "id": "5fde6176",
+    "word": "沈む",
+    "reading": "しずむ, shizumu",
+    "meaning": "to sink; to set (sun); to feel down"
+  },
+  {
+    "id": "603a8068",
+    "word": "過敏・敏感",
+    "reading": "かびん・びんかん, kabin / binkan",
+    "meaning": "oversensitive, hypersensitive (過敏) / sensitive, perceptive (敏感)"
   },
   {
     "id": "612bfa77",
@@ -660,10 +1290,34 @@
     "meaning": "To master, to perfect, to carry to extremes, to investigate thoroughly"
   },
   {
+    "id": "620db06b",
+    "word": "左翼・右翼",
+    "reading": "さよく・うよく, sayoku / uyoku",
+    "meaning": "the left wing / the right wing (politics); left/right flank or wing"
+  },
+  {
+    "id": "6235401f",
+    "word": "境界線・境",
+    "reading": "きょうかいせん・さかい, kyōkaisen / sakai",
+    "meaning": "boundary line, border (境界線) / boundary, border; the line between (境)"
+  },
+  {
+    "id": "62674f62",
+    "word": "様式",
+    "reading": "ようしき, yōshiki",
+    "meaning": "style, form, mode; format (of a document)"
+  },
+  {
     "id": "62aad83a",
     "word": "群れ",
     "reading": "mure",
     "meaning": "Group, herd, flock, swarm, pack"
+  },
+  {
+    "id": "62d8282c",
+    "word": "一斉に",
+    "reading": "いっせいに, issei ni",
+    "meaning": "all at once, simultaneously, in unison"
   },
   {
     "id": "6321c6c8",
@@ -702,10 +1356,70 @@
     "meaning": "emptiness, hollowness, vacancy, vanity"
   },
   {
+    "id": "67d8404d",
+    "word": "祝福 v/s 幸運",
+    "reading": "しゅくふく / こううん, shukufuku / kōun",
+    "meaning": "blessing, congratulation v/s good luck, good fortune"
+  },
+  {
+    "id": "680d8a0d",
+    "word": "寛大",
+    "reading": "かんだい, kandai",
+    "meaning": "generous, magnanimous, tolerant, lenient"
+  },
+  {
+    "id": "68720a5b",
+    "word": "お世辞",
+    "reading": "おせじ, oseji",
+    "meaning": "flattery, compliment (insincere), lip service"
+  },
+  {
+    "id": "6883965e",
+    "word": "産業革命",
+    "reading": "さんぎょうかくめい, sangyō kakumei",
+    "meaning": "the Industrial Revolution; an industrial revolution"
+  },
+  {
+    "id": "69ac26d3",
+    "word": "洪水",
+    "reading": "こうずい, kōzui",
+    "meaning": "flood; a flood (of things), deluge"
+  },
+  {
+    "id": "6a0b48f4",
+    "word": "升",
+    "reading": "ます, masu",
+    "meaning": "masu — a square wooden measuring box (traditional unit of volume)"
+  },
+  {
+    "id": "6a2ab8b3",
+    "word": "究める",
+    "reading": "きわめる, kiwameru",
+    "meaning": "to master, investigate thoroughly, get to the bottom of"
+  },
+  {
+    "id": "6ab66c51",
+    "word": "困難",
+    "reading": "こんなん, konnan",
+    "meaning": "difficulty, hardship"
+  },
+  {
     "id": "6b14f4a6",
     "word": "金銭",
     "reading": "きんせん, kinsen",
     "meaning": "money, cash, monetary matters"
+  },
+  {
+    "id": "6b3c1f6b",
+    "word": "得心",
+    "reading": "とくしん, tokushin",
+    "meaning": "full understanding and acceptance, being convinced"
+  },
+  {
+    "id": "6ba9e106",
+    "word": "眺める",
+    "reading": "ながめる, nagameru",
+    "meaning": "to gaze at, look out over, contemplate (a view)"
   },
   {
     "id": "6ce77738",
@@ -750,6 +1464,12 @@
     "meaning": "Gist, summary, main point, essence, outline"
   },
   {
+    "id": "6e6868bd",
+    "word": "足し算・引き算・掛け算・割り算",
+    "reading": "たしざん・ひきざん・かけざん・わりざん, tashizan / hikizan / kakezan / warizan",
+    "meaning": "addition, subtraction, multiplication, division (the four arithmetic operations)"
+  },
+  {
     "id": "6f5378e5",
     "word": "塗る",
     "reading": "nuru",
@@ -760,6 +1480,12 @@
     "word": "息苦しい",
     "reading": "ikigurushii",
     "meaning": "Suffocating, stifling, oppressive, breathless"
+  },
+  {
+    "id": "6f9ecbd2",
+    "word": "変換",
+    "reading": "へんかん, henkan",
+    "meaning": "conversion, transformation (of data, form); (kana-kanji) conversion"
   },
   {
     "id": "6fa46f41",
@@ -774,6 +1500,18 @@
     "meaning": "(honorific) coming, going, visiting — the respectful word for someone's \"coming\" or \"going,\" used most in お越しください (\"please come\")"
   },
   {
+    "id": "6fc0a05c",
+    "word": "留める",
+    "reading": "とめる／とどめる, tomeru / todomeru",
+    "meaning": "to fasten, fix in place (とめる); to keep, retain, stop at (とどめる)"
+  },
+  {
+    "id": "70c016cb",
+    "word": "資本主義",
+    "reading": "しほんしゅぎ, shihon shugi",
+    "meaning": "capitalism"
+  },
+  {
     "id": "70e09a9e",
     "word": "双方",
     "reading": "sōhō",
@@ -786,6 +1524,24 @@
     "meaning": "to challenge, to take on, to dare, to defy, to make an attempt at"
   },
   {
+    "id": "7250702a",
+    "word": "嫉妬",
+    "reading": "しっと, shitto",
+    "meaning": "jealousy, envy"
+  },
+  {
+    "id": "72edbc9c",
+    "word": "錯覚",
+    "reading": "さっかく, sakkaku",
+    "meaning": "illusion, misperception; mistaken belief"
+  },
+  {
+    "id": "73239750",
+    "word": "誘因",
+    "reading": "ゆういん, yūin",
+    "meaning": "cause, trigger, inducement, incentive"
+  },
+  {
     "id": "73eecf6c",
     "word": "とうてい",
     "reading": "toutei",
@@ -796,6 +1552,42 @@
     "word": "生まれながらに",
     "reading": "umarenagara ni",
     "meaning": "From birth, by nature, innately, naturally"
+  },
+  {
+    "id": "74dc40fa",
+    "word": "中庭・坪庭",
+    "reading": "なかにわ・つぼにわ, nakaniwa / tsuboniwa",
+    "meaning": "courtyard / tsuboniwa (small inner garden of a townhouse)"
+  },
+  {
+    "id": "750a0f85",
+    "word": "発見 v/s 発覚",
+    "reading": "はっけん / はっかく, hakken / hakkaku",
+    "meaning": "discovery v/s coming to light (of something hidden, usually wrongdoing)"
+  },
+  {
+    "id": "755ef9b5",
+    "word": "一見",
+    "reading": "いっけん, ikken",
+    "meaning": "at first glance, seemingly; a single look"
+  },
+  {
+    "id": "75d8fa45",
+    "word": "劣る v/s 優れる",
+    "reading": "おとる / すぐれる, otoru / sugureru",
+    "meaning": "to be inferior to v/s to be excellent, surpass"
+  },
+  {
+    "id": "760df63a",
+    "word": "全身全霊",
+    "reading": "ぜんしんぜんれい, zenshin zenrei",
+    "meaning": "with one's whole body and soul, heart and soul"
+  },
+  {
+    "id": "76146a3b",
+    "word": "反省",
+    "reading": "はんせい, hansei",
+    "meaning": "reflection, self-examination; regret, remorse (over one's mistakes)"
   },
   {
     "id": "77044646",
@@ -816,10 +1608,40 @@
     "meaning": "delinquency, misconduct, misbehavior — especially juvenile delinquency"
   },
   {
+    "id": "77f89f12",
+    "word": "機械",
+    "reading": "きかい, kikai",
+    "meaning": "machine, machinery, mechanism"
+  },
+  {
+    "id": "78564e80",
+    "word": "追突",
+    "reading": "ついとつ, tsuitotsu",
+    "meaning": "rear-end collision"
+  },
+  {
+    "id": "785e317d",
+    "word": "低所得者層",
+    "reading": "ていしょとくしゃそう, teishotokusha-sō",
+    "meaning": "low-income bracket, low-income earners"
+  },
+  {
     "id": "7872e0ed",
     "word": "増し",
     "reading": "mashi",
     "meaning": "Better, preferable, more (comparative)"
+  },
+  {
+    "id": "78a76b67",
+    "word": "価値",
+    "reading": "かち, kachi",
+    "meaning": "value, worth"
+  },
+  {
+    "id": "79109d2b",
+    "word": "連想",
+    "reading": "れんそう, rensō",
+    "meaning": "association (of ideas); to be reminded of"
   },
   {
     "id": "79905b53",
@@ -828,16 +1650,40 @@
     "meaning": "exaggeration, overstatement, hyperbole"
   },
   {
+    "id": "79e9eb09",
+    "word": "首府",
+    "reading": "しゅふ, shufu",
+    "meaning": "capital, seat of government"
+  },
+  {
+    "id": "7a47f4b9",
+    "word": "青年",
+    "reading": "せいねん, seinen",
+    "meaning": "youth, young man (roughly late teens to twenties)"
+  },
+  {
     "id": "7a4e0885",
     "word": "循環",
     "reading": "junkan",
     "meaning": "Circulation, cycle, loop"
   },
   {
+    "id": "7a698794",
+    "word": "分散",
+    "reading": "ぶんさん, bunsan",
+    "meaning": "dispersion, scattering, spreading out; (statistics) variance"
+  },
+  {
     "id": "7ab4fa84",
     "word": "主体性",
     "reading": "shutaisei",
     "meaning": "Independence, autonomy, initiative, self-reliance, subjectivity"
+  },
+  {
+    "id": "7b50ab0e",
+    "word": "優劣",
+    "reading": "ゆうれつ, yūretsu",
+    "meaning": "superiority and inferiority; relative merits"
   },
   {
     "id": "7b84f486",
@@ -850,6 +1696,24 @@
     "word": "～がち",
     "reading": "gachi",
     "meaning": "tends to ~, apt to ~, prone to ~, often ~ (usually with negative connotation)"
+  },
+  {
+    "id": "7bdcab35",
+    "word": "凍る・溶ける",
+    "reading": "こおる・とける, kooru / tokeru",
+    "meaning": "to freeze / to melt, dissolve"
+  },
+  {
+    "id": "7c649591",
+    "word": "指摘",
+    "reading": "してき, shiteki",
+    "meaning": "pointing out, indication, remark"
+  },
+  {
+    "id": "7d7e1dc4",
+    "word": "森林",
+    "reading": "しんりん, shinrin",
+    "meaning": "forest, woods"
   },
   {
     "id": "7e8e7b4e",
@@ -870,16 +1734,52 @@
     "meaning": "to reflect on, to look back on, to examine (oneself or one's actions)"
   },
   {
+    "id": "7f97fc9b",
+    "word": "保持",
+    "reading": "ほじ, hoji",
+    "meaning": "retention, maintenance, holding (a record, position, data)"
+  },
+  {
+    "id": "8016a29c",
+    "word": "伝承",
+    "reading": "でんしょう, denshō",
+    "meaning": "legend, tradition handed down (orally)"
+  },
+  {
     "id": "80f95ea5",
     "word": "報道",
     "reading": "houdou",
     "meaning": "News report, reporting, press coverage"
   },
   {
+    "id": "822c8ead",
+    "word": "由緒正しい",
+    "reading": "ゆいしょただしい, yuisho tadashii",
+    "meaning": "of distinguished lineage, with a respectable history, time-honoured"
+  },
+  {
+    "id": "8243ea65",
+    "word": "衰える",
+    "reading": "おとろえる, otoroeru",
+    "meaning": "to weaken, decline, fade, waste away"
+  },
+  {
+    "id": "825256eb",
+    "word": "中途半端",
+    "reading": "ちゅうとはんぱ, chūto hanpa",
+    "meaning": "halfway, half-baked, incomplete, neither one thing nor the other"
+  },
+  {
     "id": "82c8503c",
     "word": "意志",
     "reading": "いし",
     "meaning": "will, willpower, volition, determination, resolve"
+  },
+  {
+    "id": "8376bbf8",
+    "word": "繁盛",
+    "reading": "はんじょう, hanjō",
+    "meaning": "prosperity, thriving (of a business)"
   },
   {
     "id": "839449dc",
@@ -900,10 +1800,22 @@
     "meaning": "Drastic decrease, sharp decline, plunge"
   },
   {
+    "id": "85c74376",
+    "word": "厳密",
+    "reading": "げんみつ, genmitsu",
+    "meaning": "strict, precise, rigorous"
+  },
+  {
     "id": "85f7aece",
     "word": "残酷",
     "reading": "ざんこく, zankoku",
     "meaning": "cruel, brutal, harsh, merciless"
+  },
+  {
+    "id": "86633bf0",
+    "word": "思春期 v/s 青春",
+    "reading": "ししゅんき / せいしゅん, shishunki / seishun",
+    "meaning": "puberty, adolescence v/s youth, the springtime of life"
   },
   {
     "id": "86878053",
@@ -924,6 +1836,24 @@
     "meaning": "Finest, supreme, top-quality, superb, exquisite"
   },
   {
+    "id": "8795b9ed",
+    "word": "老い",
+    "reading": "おい, oi",
+    "meaning": "old age, aging; the old"
+  },
+  {
+    "id": "87c6c0ec",
+    "word": "有無",
+    "reading": "うむ, umu",
+    "meaning": "presence or absence; yes or no, existence"
+  },
+  {
+    "id": "880d9b6f",
+    "word": "法律",
+    "reading": "ほうりつ, hōritsu",
+    "meaning": "law, legislation"
+  },
+  {
     "id": "88326119",
     "word": "おそらく",
     "reading": "osoraku",
@@ -936,10 +1866,40 @@
     "meaning": "scale, measure, standard, yardstick; (figurative) criterion for judgment"
   },
   {
+    "id": "88f3901c",
+    "word": "べっぴん",
+    "reading": "べっぴん, beppin",
+    "meaning": "a beautiful woman, a beauty (colloquial)"
+  },
+  {
+    "id": "8a4cdaca",
+    "word": "整然",
+    "reading": "せいぜん, seizen",
+    "meaning": "orderly, neat, well-organized"
+  },
+  {
+    "id": "8a58eee8",
+    "word": "執筆",
+    "reading": "しっぴつ, shippitsu",
+    "meaning": "writing (a book, article)"
+  },
+  {
     "id": "8b693f0e",
     "word": "目を見張るものがある",
     "reading": "めをみはるものがある",
     "meaning": "to be remarkable/striking, there's something impressive about it, it's eye-opening, it commands admiration"
+  },
+  {
+    "id": "8c422b1c",
+    "word": "総動員",
+    "reading": "そうどういん, sōdōin",
+    "meaning": "general mobilization; mobilizing everything/everyone"
+  },
+  {
+    "id": "8d836399",
+    "word": "幽霊",
+    "reading": "ゆうれい, yūrei",
+    "meaning": "ghost, spirit of the dead"
   },
   {
     "id": "8dee691b",
@@ -960,16 +1920,52 @@
     "meaning": "Self-awareness, consciousness, realization, sense of responsibility"
   },
   {
+    "id": "914134b3",
+    "word": "根本",
+    "reading": "こんぽん, konpon",
+    "meaning": "root, foundation, basis, fundamentals"
+  },
+  {
     "id": "91ab7202",
     "word": "混雑",
     "reading": "こんざつ",
     "meaning": "Congestion, crowding, heavy traffic, jam"
   },
   {
+    "id": "91fb9457",
+    "word": "国宝",
+    "reading": "こくほう, kokuhō",
+    "meaning": "national treasure"
+  },
+  {
+    "id": "9307f9da",
+    "word": "著者・著書",
+    "reading": "ちょしゃ・ちょしょ, chosha / chosho",
+    "meaning": "author (著者) and a book one has written (著書)"
+  },
+  {
+    "id": "93767f5b",
+    "word": "万事",
+    "reading": "ばんじ, banji",
+    "meaning": "everything, all things"
+  },
+  {
     "id": "93ba89e9",
     "word": "良心",
     "reading": "ryoushin",
     "meaning": "Conscience, moral sense"
+  },
+  {
+    "id": "93f5076d",
+    "word": "休息",
+    "reading": "きゅうそく, kyūsoku",
+    "meaning": "rest, repose, break"
+  },
+  {
+    "id": "9476e2c6",
+    "word": "担ぎ屋",
+    "reading": "かつぎや, katsugiya",
+    "meaning": "a superstitious person; (also) a peddler/carrier of goods (e.g. black-market runner)"
   },
   {
     "id": "94b9ce11",
@@ -984,10 +1980,28 @@
     "meaning": "in accordance with, depending on, corresponding to, in response to"
   },
   {
+    "id": "96d8695c",
+    "word": "僧侶",
+    "reading": "そうりょ, sōryo",
+    "meaning": "Buddhist priest, monk"
+  },
+  {
+    "id": "975c85a7",
+    "word": "整理",
+    "reading": "せいり, seiri",
+    "meaning": "sorting out, putting in order, tidying; (restructuring) cutbacks"
+  },
+  {
     "id": "97afea73",
     "word": "善人",
     "reading": "zennin",
     "meaning": "A good person, a virtuous person, a person of good character"
+  },
+  {
+    "id": "97b23c25",
+    "word": "抱える",
+    "reading": "かかえる, kakaeru",
+    "meaning": "to hold in one's arms; to have (problems, debts, responsibilities); to employ"
   },
   {
     "id": "97cbcb7d",
@@ -996,16 +2010,58 @@
     "meaning": "Dare to, deliberately, boldly, go out of one's way to"
   },
   {
+    "id": "97e038b5",
+    "word": "性質",
+    "reading": "せいしつ, seishitsu",
+    "meaning": "nature, character, disposition; properties (of a substance)"
+  },
+  {
     "id": "97e2324a",
     "word": "必ずしも",
     "reading": "かならずしも",
     "meaning": "not necessarily, not always, not entirely"
   },
   {
+    "id": "983d0f44",
+    "word": "摩擦",
+    "reading": "まさつ, masatsu",
+    "meaning": "friction; conflict, discord"
+  },
+  {
+    "id": "98bdda45",
+    "word": "実がなる",
+    "reading": "みがなる, mi ga naru",
+    "meaning": "to bear fruit"
+  },
+  {
+    "id": "993a47fd",
+    "word": "秩序",
+    "reading": "ちつじょ, chitsujo",
+    "meaning": "order, system, discipline"
+  },
+  {
     "id": "99d1cc74",
     "word": "傾く",
     "reading": "katamuku",
     "meaning": "To lean, to tilt, to incline, to decline (financially)"
+  },
+  {
+    "id": "99eb5027",
+    "word": "伝染",
+    "reading": "でんせん, densen",
+    "meaning": "contagion, infection; (figuratively) spreading, being catching"
+  },
+  {
+    "id": "9af71039",
+    "word": "現象",
+    "reading": "げんしょう, genshō",
+    "meaning": "phenomenon, occurrence"
+  },
+  {
+    "id": "9b148afe",
+    "word": "傾倒",
+    "reading": "けいとう, keitō",
+    "meaning": "devotion, admiration, being deeply drawn to"
   },
   {
     "id": "9b49fca9",
@@ -1026,16 +2082,58 @@
     "meaning": "Restraint, restriction, binding, detention"
   },
   {
+    "id": "9bd9499a",
+    "word": "孤独",
+    "reading": "こどく, kodoku",
+    "meaning": "loneliness, solitude, isolation"
+  },
+  {
     "id": "9bdec68c",
     "word": "虐待",
     "reading": "gyakutai",
     "meaning": "Abuse, maltreatment, ill-treatment"
   },
   {
+    "id": "9c677dc9",
+    "word": "万人 v/s 凡人",
+    "reading": "ばんにん / ぼんじん, bannin / bonjin",
+    "meaning": "everyone, all people v/s an ordinary, mediocre person"
+  },
+  {
+    "id": "9c742ed0",
+    "word": "媒介",
+    "reading": "ばいかい, baikai",
+    "meaning": "mediation, intermediary; (disease) transmission, vector"
+  },
+  {
+    "id": "9ca3ad60",
+    "word": "統一",
+    "reading": "とういつ, tōitsu",
+    "meaning": "unification, unity, standardization"
+  },
+  {
+    "id": "9f2af44a",
+    "word": "視聴",
+    "reading": "しちょう, shichō",
+    "meaning": "viewing and listening; watching (TV, video)"
+  },
+  {
+    "id": "9f55e89b",
+    "word": "征服",
+    "reading": "せいふく, seifuku",
+    "meaning": "conquest, conquering"
+  },
+  {
     "id": "9fc56bc1",
     "word": "模倣",
     "reading": "mohō",
     "meaning": "Imitation, mimicry, copying"
+  },
+  {
+    "id": "a04365f8",
+    "word": "風情",
+    "reading": "ふぜい, fuzei",
+    "meaning": "elegance, taste, charm, atmosphere; (humble suffix) the likes of"
   },
   {
     "id": "a084ce6d",
@@ -1050,10 +2148,22 @@
     "meaning": "Demand, request, requirement, claim"
   },
   {
+    "id": "a0d818d2",
+    "word": "容易",
+    "reading": "ようい, yōi",
+    "meaning": "easy, simple"
+  },
+  {
     "id": "a0f77da3",
     "word": "連鎖",
     "reading": "れんさ",
     "meaning": "Chain, linkage, sequence, chain reaction"
+  },
+  {
+    "id": "a17b33bb",
+    "word": "幽玄",
+    "reading": "ゆうげん, yūgen",
+    "meaning": "yūgen — subtle, profound, mysterious beauty"
   },
   {
     "id": "a1f143d0",
@@ -1066,6 +2176,12 @@
     "word": "無礼講",
     "reading": "ぶれいこう",
     "meaning": "Putting aside rank/formality, informal gathering, \"anything goes\" party"
+  },
+  {
+    "id": "a277fdd5",
+    "word": "変身",
+    "reading": "へんしん, henshin",
+    "meaning": "transformation (of one's appearance), metamorphosis"
   },
   {
     "id": "a2a04fd9",
@@ -1086,6 +2202,24 @@
     "meaning": "Master-disciple relationship, teacher-student relationship, mentor-mentee relationship"
   },
   {
+    "id": "a3a6198b",
+    "word": "個性",
+    "reading": "こせい, kosei",
+    "meaning": "individuality, personality, distinctive character"
+  },
+  {
+    "id": "a483d552",
+    "word": "一概に",
+    "reading": "いちがいに, ichigai ni",
+    "meaning": "(not) categorically, (not) as a rule, (can't) generalize"
+  },
+  {
+    "id": "a483f4fe",
+    "word": "同窓会",
+    "reading": "どうそうかい, dōsōkai",
+    "meaning": "class reunion; alumni association"
+  },
+  {
     "id": "a4896519",
     "word": "ひょっとしたら・もしかしたら〜かもしれない",
     "reading": "hyottoshitara ~ kamoshirenai",
@@ -1098,10 +2232,22 @@
     "meaning": "to look up (at); to look up to, respect, revere; to ask for / seek (instructions, judgment, aid) from a superior"
   },
   {
+    "id": "a6615257",
+    "word": "方言・標準語",
+    "reading": "ほうげん・ひょうじゅんご, hōgen / hyōjungo",
+    "meaning": "dialect / standard language"
+  },
+  {
     "id": "a6e03337",
     "word": "途絶えた",
     "reading": "todaeta",
     "meaning": "Was interrupted, was cut off, ceased, stopped (past tense of 途絶える)"
+  },
+  {
+    "id": "a6ee4e59",
+    "word": "繁栄",
+    "reading": "はんえい, han'ei",
+    "meaning": "prosperity, flourishing"
   },
   {
     "id": "a6f6e6ab",
@@ -1140,6 +2286,12 @@
     "meaning": "Attention, focus, notice, paying attention to"
   },
   {
+    "id": "a89462ad",
+    "word": "願望",
+    "reading": "がんぼう, ganbō",
+    "meaning": "desire, wish, longing"
+  },
+  {
     "id": "a8eae12c",
     "word": "刺激",
     "reading": "shigeki",
@@ -1156,6 +2308,12 @@
     "word": "自己嫌悪",
     "reading": "じこけんお",
     "meaning": "self-hatred, self-loathing, self-disgust"
+  },
+  {
+    "id": "a8fc98e5",
+    "word": "軽薄",
+    "reading": "けいはく, keihaku",
+    "meaning": "frivolous, flippant, shallow"
   },
   {
     "id": "a9601762",
@@ -1188,10 +2346,40 @@
     "meaning": "support, backing, endorsement (of a person, idea, or policy)"
   },
   {
+    "id": "aa658716",
+    "word": "突っ張り棒",
+    "reading": "つっぱりぼう, tsuppari bō",
+    "meaning": "tension rod (spring rod held between two walls)"
+  },
+  {
     "id": "aa67aa12",
     "word": "しばしば",
     "reading": "shibashiba",
     "meaning": "often, frequently, repeatedly, time and again"
+  },
+  {
+    "id": "aabd6562",
+    "word": "身内",
+    "reading": "みうち, miuchi",
+    "meaning": "one's relatives, family; insiders, one's own people"
+  },
+  {
+    "id": "ab02b9e5",
+    "word": "育児",
+    "reading": "いくじ, ikuji",
+    "meaning": "childcare, raising children, parenting"
+  },
+  {
+    "id": "acdf2285",
+    "word": "新奇",
+    "reading": "しんき, shinki",
+    "meaning": "novelty; novel, new and strange"
+  },
+  {
+    "id": "ad801f69",
+    "word": "定める・定まる",
+    "reading": "さだめる・さだまる, sadameru / sadamaru",
+    "meaning": "to establish, determine, lay down / to be settled, be fixed"
   },
   {
     "id": "adad104f",
@@ -1206,6 +2394,18 @@
     "meaning": "Reporter, journalist"
   },
   {
+    "id": "ae21a9c2",
+    "word": "競争",
+    "reading": "きょうそう, kyōsō",
+    "meaning": "competition, contest, rivalry"
+  },
+  {
+    "id": "ae2aad53",
+    "word": "脅迫",
+    "reading": "きょうはく, kyōhaku",
+    "meaning": "threat, intimidation; coercion"
+  },
+  {
     "id": "aed0a9f1",
     "word": "姿勢",
     "reading": "shisei",
@@ -1218,16 +2418,46 @@
     "meaning": "Incomprehensible, mysterious, puzzling, inexplicable, unfathomable"
   },
   {
+    "id": "b01146c0",
+    "word": "沈黙",
+    "reading": "ちんもく, chinmoku",
+    "meaning": "silence; keeping silent"
+  },
+  {
     "id": "b0148454",
     "word": "躾",
     "reading": "shitsuke",
     "meaning": "Discipline, training, upbringing, manners"
   },
   {
+    "id": "b0aa412f",
+    "word": "話題",
+    "reading": "わだい, wadai",
+    "meaning": "topic, subject (of conversation)"
+  },
+  {
+    "id": "b0b31451",
+    "word": "探究",
+    "reading": "たんきゅう, tankyū",
+    "meaning": "inquiry, investigation, pursuit (of truth/knowledge)"
+  },
+  {
     "id": "b0d9a303",
     "word": "戒め",
     "reading": "いましめ",
     "meaning": "(1) admonition, warning, lesson learned; (2) precept, commandment, moral teaching; (3) caution against repeating wrongdoing"
+  },
+  {
+    "id": "b10b8464",
+    "word": "満潮・干潮",
+    "reading": "まんちょう・かんちょう, manchō / kanchō",
+    "meaning": "high tide / low tide"
+  },
+  {
+    "id": "b11eafeb",
+    "word": "忍耐",
+    "reading": "にんたい, nintai",
+    "meaning": "endurance, perseverance, patience"
   },
   {
     "id": "b1b0a211",
@@ -1260,10 +2490,34 @@
     "meaning": "to become muddy, to become cloudy, to become impure, to grow turbid; (linguistics) to be voiced"
   },
   {
+    "id": "b3dab0a2",
+    "word": "習性",
+    "reading": "しゅうせい, shūsei",
+    "meaning": "habit, behaviour pattern (especially of animals); acquired trait"
+  },
+  {
+    "id": "b3e2b25a",
+    "word": "交渉",
+    "reading": "こうしょう, kōshō",
+    "meaning": "negotiation; dealings, contact"
+  },
+  {
     "id": "b4674749",
     "word": "ようが〜まいが",
     "reading": "yō ga ~ mai ga",
     "meaning": "Whether or not, regardless of whether, no matter if"
+  },
+  {
+    "id": "b52617e7",
+    "word": "別荘",
+    "reading": "べっそう, bessō",
+    "meaning": "holiday home, villa, cottage"
+  },
+  {
+    "id": "b75e534d",
+    "word": "獲得",
+    "reading": "かくとく, kakutoku",
+    "meaning": "acquisition, winning, obtaining (through effort)"
   },
   {
     "id": "b7a1cb88",
@@ -1278,10 +2532,34 @@
     "meaning": "To discuss, to debate, to argue, to discourse on"
   },
   {
+    "id": "b8e7fb18",
+    "word": "官僚",
+    "reading": "かんりょう, kanryō",
+    "meaning": "bureaucrat, government official; the bureaucracy"
+  },
+  {
     "id": "b967e0bf",
     "word": "ツケが回ってくる",
     "reading": "tsuke ga mawatte kuru",
     "meaning": "To face the consequences, the bill comes due, chickens come home to roost, karma catches up"
+  },
+  {
+    "id": "b98f8a9e",
+    "word": "掲示板",
+    "reading": "けいじばん, keijiban",
+    "meaning": "bulletin board, notice board; (internet) message board"
+  },
+  {
+    "id": "b99ce8c2",
+    "word": "命名",
+    "reading": "めいめい, meimei",
+    "meaning": "naming, christening"
+  },
+  {
+    "id": "b9c69612",
+    "word": "参照",
+    "reading": "さんしょう, sanshō",
+    "meaning": "reference, consulting (a source)"
   },
   {
     "id": "ba0b6241",
@@ -1300,6 +2578,12 @@
     "word": "臨む",
     "reading": "のぞむ, nozomu",
     "meaning": "to face, to confront, to attend, to be present at (a situation, exam, ceremony); to look out onto"
+  },
+  {
+    "id": "bb519446",
+    "word": "蒸発",
+    "reading": "じょうはつ, jōhatsu",
+    "meaning": "evaporation; (of a person) vanishing without a trace"
   },
   {
     "id": "bc549d5d",
@@ -1326,10 +2610,28 @@
     "meaning": "Saving, economy, conservation, thrift"
   },
   {
+    "id": "be127df7",
+    "word": "風潮",
+    "reading": "ふうちょう, fūchō",
+    "meaning": "(social) trend, current, climate of opinion"
+  },
+  {
     "id": "be332a6c",
     "word": "めど",
     "reading": "medo",
     "meaning": "prospect, outlook, end in sight, target, goal"
+  },
+  {
+    "id": "be4f8899",
+    "word": "心臓",
+    "reading": "しんぞう, shinzō",
+    "meaning": "heart (the organ); core, centre; nerve, guts"
+  },
+  {
+    "id": "be69c3ff",
+    "word": "根気",
+    "reading": "こんき, konki",
+    "meaning": "patience, perseverance, stamina (for tedious work)"
   },
   {
     "id": "bf1a5da9",
@@ -1350,16 +2652,70 @@
     "meaning": "to be clear, sharp, vivid, crisp, lucid; (of the mind) to be sharp and alert; (of light/color/sound) to be clear; (of cold) to be biting"
   },
   {
+    "id": "c064c357",
+    "word": "〜と言っても過言ではない",
+    "reading": "といってもかごんではない, to itte mo kagon dewa nai",
+    "meaning": "it's no exaggeration to say ~"
+  },
+  {
+    "id": "c0d0b7e9",
+    "word": "協力 v/s 努力",
+    "reading": "きょうりょく / どりょく, kyōryoku / doryoku",
+    "meaning": "cooperation v/s effort"
+  },
+  {
     "id": "c1315d66",
     "word": "褐色",
     "reading": "kasshoku",
     "meaning": "Brown, brownish color, tawny"
   },
   {
+    "id": "c17a2a70",
+    "word": "説得 v/s 納得",
+    "reading": "せっとく / なっとく, settoku / nattoku",
+    "meaning": "persuasion (convincing someone) v/s being convinced, understanding and accepting"
+  },
+  {
+    "id": "c18c207e",
+    "word": "僻地",
+    "reading": "へきち, hekichi",
+    "meaning": "remote area, out-of-the-way place, backwater"
+  },
+  {
+    "id": "c19aec7a",
+    "word": "範囲",
+    "reading": "はんい, han'i",
+    "meaning": "range, scope, extent, sphere"
+  },
+  {
+    "id": "c25dac69",
+    "word": "民衆",
+    "reading": "みんしゅう, minshū",
+    "meaning": "the people, the masses, the populace"
+  },
+  {
     "id": "c38322e2",
     "word": "疑う",
     "reading": "utagau",
     "meaning": "To doubt, to suspect, to question"
+  },
+  {
+    "id": "c39381d5",
+    "word": "過信",
+    "reading": "かしん, kashin",
+    "meaning": "overconfidence; placing too much trust (in something)"
+  },
+  {
+    "id": "c3df2d66",
+    "word": "貴重品",
+    "reading": "きちょうひん, kichōhin",
+    "meaning": "valuables"
+  },
+  {
+    "id": "c3e03167",
+    "word": "領域",
+    "reading": "りょういき, ryōiki",
+    "meaning": "territory, domain, field, area"
   },
   {
     "id": "c401fee7",
@@ -1372,6 +2728,12 @@
     "word": "台頭",
     "reading": "たいとう",
     "meaning": "rise, emergence, coming to prominence, gaining power/influence"
+  },
+  {
+    "id": "c4b6fdd3",
+    "word": "操る",
+    "reading": "あやつる, ayatsuru",
+    "meaning": "to manipulate, operate, handle skilfully; to speak (a language) fluently"
   },
   {
     "id": "c5157f1d",
@@ -1398,10 +2760,22 @@
     "meaning": "To be exposed to people's gazes, to be stared at, to be subjected to stares"
   },
   {
+    "id": "c745d4a0",
+    "word": "奪う",
+    "reading": "うばう, ubau",
+    "meaning": "to take by force, rob, snatch; to captivate"
+  },
+  {
     "id": "c77ae198",
     "word": "ところが",
     "reading": "tokoro ga",
     "meaning": "However, but, contrary to expectations, unexpectedly"
+  },
+  {
+    "id": "c9037bfa",
+    "word": "大人びる",
+    "reading": "おとなびる, otonabiru",
+    "meaning": "to look/act grown-up, be mature for one's age"
   },
   {
     "id": "c96198b1",
@@ -1422,6 +2796,24 @@
     "meaning": "As if, as though, just like, exactly like"
   },
   {
+    "id": "cac18c8e",
+    "word": "突っ張る",
+    "reading": "つっぱる, tsupparu",
+    "meaning": "to brace, prop up; to be stiff; to act tough, be defiant"
+  },
+  {
+    "id": "cb67b62d",
+    "word": "ともかく",
+    "reading": "ともかく, tomokaku",
+    "meaning": "anyway, at any rate; setting aside ~"
+  },
+  {
+    "id": "cb9a1b9d",
+    "word": "頻繁",
+    "reading": "ひんぱん, hinpan",
+    "meaning": "frequent"
+  },
+  {
     "id": "cba95a3f",
     "word": "訴える",
     "reading": "うったえる",
@@ -1434,10 +2826,46 @@
     "meaning": "Habit, custom, practice"
   },
   {
+    "id": "cc698759",
+    "word": "普遍的",
+    "reading": "ふへんてき, fuhenteki",
+    "meaning": "universal"
+  },
+  {
+    "id": "cde63356",
+    "word": "容量",
+    "reading": "ようりょう, yōryō",
+    "meaning": "capacity, volume; (data) storage size"
+  },
+  {
+    "id": "ce69ce2f",
+    "word": "光景",
+    "reading": "こうけい, kōkei",
+    "meaning": "scene, sight, spectacle"
+  },
+  {
+    "id": "cecb9566",
+    "word": "罪・罰",
+    "reading": "つみ・ばつ, tsumi / batsu",
+    "meaning": "sin, crime, guilt (罪) / punishment, penalty (罰)"
+  },
+  {
     "id": "cf17e814",
     "word": "ざる",
     "reading": "zaru",
     "meaning": "Not ~, without ~ing (classical negative)"
+  },
+  {
+    "id": "cf24d34b",
+    "word": "灰色",
+    "reading": "はいいろ, haiiro",
+    "meaning": "grey (colour); gloomy; suspicious, a grey area"
+  },
+  {
+    "id": "cf3e2075",
+    "word": "起源",
+    "reading": "きげん, kigen",
+    "meaning": "origin, beginning, source"
   },
   {
     "id": "cf539cd3",
@@ -1452,6 +2880,18 @@
     "meaning": "Kitchen"
   },
   {
+    "id": "d00c20a1",
+    "word": "情景",
+    "reading": "じょうけい, jōkei",
+    "meaning": "scene, sight (that evokes emotion)"
+  },
+  {
+    "id": "d0a06024",
+    "word": "容貌",
+    "reading": "ようぼう, yōbō",
+    "meaning": "looks, appearance, features (of a face)"
+  },
+  {
     "id": "d0c19e75",
     "word": "～ざるを得ない",
     "reading": "zaru o enai",
@@ -1464,10 +2904,22 @@
     "meaning": "Exactly alike, identical, spitting image; entirely, completely, all"
   },
   {
+    "id": "d1e6246d",
+    "word": "情けない",
+    "reading": "なさけない, nasakenai",
+    "meaning": "pathetic, shameful, miserable"
+  },
+  {
     "id": "d1f6b48d",
     "word": "気味が悪い",
     "reading": "きみがわるい, kimi ga warui",
     "meaning": "creepy, eerie, unsettling, uneasy, gives one the creeps"
+  },
+  {
+    "id": "d232ed8d",
+    "word": "食卓",
+    "reading": "しょくたく, shokutaku",
+    "meaning": "dining table; (one's) table, meals"
   },
   {
     "id": "d2d24c46",
@@ -1506,6 +2958,12 @@
     "meaning": "(1) professor (academic title); (2) teaching, instruction (the act of teaching, especially specialized knowledge or skill)"
   },
   {
+    "id": "d5289c04",
+    "word": "騒ぐ",
+    "reading": "さわぐ, sawagu",
+    "meaning": "to make noise, be rowdy; to make a fuss, clamour"
+  },
+  {
     "id": "d5e7a3fd",
     "word": "不幸",
     "reading": "fukō",
@@ -1518,16 +2976,46 @@
     "meaning": "Thought, idea, conception, mental image"
   },
   {
+    "id": "d7ab0118",
+    "word": "比較",
+    "reading": "ひかく, hikaku",
+    "meaning": "comparison; to compare"
+  },
+  {
+    "id": "d7cb1859",
+    "word": "利得 v/s 利益",
+    "reading": "りとく / りえき, ritoku / rieki",
+    "meaning": "gain, profit (利得) v/s profit, benefit (利益)"
+  },
+  {
     "id": "d7ced59f",
     "word": "一片",
     "reading": "ippen",
     "meaning": "A fragment, a piece, a bit, a scrap; a single slice"
   },
   {
+    "id": "d7db7e8c",
+    "word": "〜を通して",
+    "reading": "をとおして, o tōshite",
+    "meaning": "through, via; throughout (a period)"
+  },
+  {
     "id": "d8a2b9da",
     "word": "生産性",
     "reading": "せいさんせい",
     "meaning": "productivity, efficiency (the rate at which output is produced relative to input — labor, time, resources)"
+  },
+  {
+    "id": "d8cd9448",
+    "word": "尊敬",
+    "reading": "そんけい, sonkei",
+    "meaning": "respect, esteem, admiration"
+  },
+  {
+    "id": "d929ba28",
+    "word": "返答",
+    "reading": "へんとう, hentō",
+    "meaning": "reply, answer, response"
   },
   {
     "id": "da1eedf4",
@@ -1554,6 +3042,24 @@
     "meaning": "To run into, to come across, to encounter (unexpectedly)"
   },
   {
+    "id": "dcc36857",
+    "word": "汽車",
+    "reading": "きしゃ, kisha",
+    "meaning": "steam train; (old-fashioned) train"
+  },
+  {
+    "id": "de3bdbb3",
+    "word": "知識・知能",
+    "reading": "ちしき・ちのう, chishiki / chinō",
+    "meaning": "knowledge (知識) / intelligence, intellect (知能)"
+  },
+  {
+    "id": "de742889",
+    "word": "希少性",
+    "reading": "きしょうせい, kishōsei",
+    "meaning": "scarcity, rarity"
+  },
+  {
     "id": "df04305d",
     "word": "躍起",
     "reading": "yakki",
@@ -1572,10 +3078,34 @@
     "meaning": "Objection, dissent, protest, disagreement"
   },
   {
+    "id": "dff33ebd",
+    "word": "支配階級 v/s 知識階級",
+    "reading": "しはいかいきゅう / ちしきかいきゅう, shihai kaikyū / chishiki kaikyū",
+    "meaning": "the ruling class v/s the intelligentsia"
+  },
+  {
+    "id": "e04a693b",
+    "word": "恐れる",
+    "reading": "おそれる, osoreru",
+    "meaning": "to fear, be afraid of; to be concerned that"
+  },
+  {
     "id": "e067b18f",
     "word": "すら",
     "reading": "sura",
     "meaning": "Even, not even, let alone"
+  },
+  {
+    "id": "e0aef8c7",
+    "word": "筆",
+    "reading": "ふで, fude",
+    "meaning": "(writing/painting) brush; writing, one's pen"
+  },
+  {
+    "id": "e0c4066e",
+    "word": "所有",
+    "reading": "しょゆう, shoyū",
+    "meaning": "ownership, possession"
   },
   {
     "id": "e10ba3eb",
@@ -1584,10 +3114,46 @@
     "meaning": "to fall into, to get caught in, to lapse into, to sink into (usually a bad state or situation)"
   },
   {
+    "id": "e1d91073",
+    "word": "順序",
+    "reading": "じゅんじょ, junjo",
+    "meaning": "order, sequence; procedure"
+  },
+  {
+    "id": "e1e8b9b6",
+    "word": "甲高い",
+    "reading": "かんだかい, kandakai",
+    "meaning": "high-pitched, shrill"
+  },
+  {
+    "id": "e2b53dc7",
+    "word": "挑戦",
+    "reading": "ちょうせん, chōsen",
+    "meaning": "challenge, attempt; to take on (a difficult task)"
+  },
+  {
     "id": "e4da9aee",
     "word": "赤の他人",
     "reading": "aka no tanin",
     "meaning": "Complete stranger, total stranger, someone with no relation whatsoever"
+  },
+  {
+    "id": "e4f2fd78",
+    "word": "寛ぐ",
+    "reading": "くつろぐ, kutsurogu",
+    "meaning": "to relax, make oneself at home, be at ease"
+  },
+  {
+    "id": "e518d56f",
+    "word": "べきではない v/s はずがない",
+    "reading": "べきではない / はずがない, beki dewa nai / hazu ga nai",
+    "meaning": "should not (moral/advice) v/s cannot possibly be (logical impossibility)"
+  },
+  {
+    "id": "e56eddcf",
+    "word": "伝達",
+    "reading": "でんたつ, dentatsu",
+    "meaning": "transmission, communication, conveying"
   },
   {
     "id": "e6406b06",
@@ -1596,10 +3162,40 @@
     "meaning": "to assist, to aid, to support, to supplement, to subsidize"
   },
   {
+    "id": "e69201e6",
+    "word": "染色",
+    "reading": "せんしょく, senshoku",
+    "meaning": "dyeing; staining (in biology)"
+  },
+  {
+    "id": "e77ec000",
+    "word": "効果",
+    "reading": "こうか, kōka",
+    "meaning": "effect, effectiveness, result"
+  },
+  {
     "id": "e89998bd",
     "word": "面積",
     "reading": "menseki",
     "meaning": "Area, surface area"
+  },
+  {
+    "id": "e8a9596a",
+    "word": "理論 v/s 仮説",
+    "reading": "りろん / かせつ, riron / kasetsu",
+    "meaning": "theory v/s hypothesis"
+  },
+  {
+    "id": "e8dd73c7",
+    "word": "測る",
+    "reading": "はかる, hakaru",
+    "meaning": "to measure (length, depth, temperature, etc.); to gauge"
+  },
+  {
+    "id": "ea1cf03b",
+    "word": "遠慮",
+    "reading": "えんりょ, enryo",
+    "meaning": "restraint, reserve, holding back (out of consideration); declining politely"
   },
   {
     "id": "ea4c75af",
@@ -1614,10 +3210,28 @@
     "meaning": "Insensitivity, dullness of feeling, being thick-skinned, being oblivious"
   },
   {
+    "id": "eb5b6027",
+    "word": "権威 v/s 権利",
+    "reading": "けんい / けんり, ken'i / kenri",
+    "meaning": "authority (prestige, an expert) v/s right (entitlement)"
+  },
+  {
+    "id": "ecaacab7",
+    "word": "太鼓判を押す",
+    "reading": "たいこばんをおす, taikoban o osu",
+    "meaning": "to guarantee, vouch for, give one's seal of approval"
+  },
+  {
     "id": "ecfc48aa",
     "word": "てっきり",
     "reading": "tekkiri",
     "meaning": "Surely, certainly, for sure, I was sure that..."
+  },
+  {
+    "id": "ed3d8302",
+    "word": "資産",
+    "reading": "しさん, shisan",
+    "meaning": "assets, property, fortune"
   },
   {
     "id": "edb1a509",
@@ -1656,10 +3270,22 @@
     "meaning": "Spray, splash, spindrift"
   },
   {
+    "id": "f50a7d1c",
+    "word": "情勢",
+    "reading": "じょうせい, jōsei",
+    "meaning": "situation, state of affairs, conditions (political/economic)"
+  },
+  {
     "id": "f544edaf",
     "word": "根底的",
     "reading": "konteiteki",
     "meaning": "Fundamental, basic, radical, foundational"
+  },
+  {
+    "id": "f6022512",
+    "word": "挨拶",
+    "reading": "あいさつ, aisatsu",
+    "meaning": "greeting; (short) speech, address; courtesy visit"
   },
   {
     "id": "f6179ca0",
@@ -1680,10 +3306,22 @@
     "meaning": "Lecture meeting, lecture event, symposium, speaking event"
   },
   {
+    "id": "f6e3ea56",
+    "word": "比例",
+    "reading": "ひれい, hirei",
+    "meaning": "proportion; to be proportional (to)"
+  },
+  {
     "id": "f73f4d81",
     "word": "小包",
     "reading": "kozutsumi",
     "meaning": "Parcel, package, small package"
+  },
+  {
+    "id": "f82d3b6e",
+    "word": "透明・不透明",
+    "reading": "とうめい・ふとうめい, tōmei / futōmei",
+    "meaning": "transparent / opaque, unclear"
   },
   {
     "id": "f865b680",
@@ -1692,10 +3330,34 @@
     "meaning": "initiative, leadership, the leading role, control (over a situation)"
   },
   {
+    "id": "f9fcaac4",
+    "word": "混乱",
+    "reading": "こんらん, konran",
+    "meaning": "confusion, chaos, disorder"
+  },
+  {
+    "id": "fa2a49ec",
+    "word": "調査",
+    "reading": "ちょうさ, chōsa",
+    "meaning": "investigation, survey, research"
+  },
+  {
+    "id": "faa012eb",
+    "word": "不可欠",
+    "reading": "ふかけつ, fukaketsu",
+    "meaning": "indispensable, essential"
+  },
+  {
     "id": "fac9f774",
     "word": "観念",
     "reading": "kannen",
     "meaning": "Idea, concept, notion; resignation, giving up"
+  },
+  {
+    "id": "faec1b83",
+    "word": "調整",
+    "reading": "ちょうせい, chōsei",
+    "meaning": "adjustment, coordination, tuning"
   },
   {
     "id": "fb7fda47",
@@ -1714,6 +3376,18 @@
     "word": "善男善女",
     "reading": "zennan-zennyo",
     "meaning": "Pious men and women, devout believers, good men and women"
+  },
+  {
+    "id": "fd6a9320",
+    "word": "親密",
+    "reading": "しんみつ, shinmitsu",
+    "meaning": "intimate, close, friendly"
+  },
+  {
+    "id": "fd76778a",
+    "word": "先進国・後進国",
+    "reading": "せんしんこく・こうしんこく, senshinkoku / kōshinkoku",
+    "meaning": "developed country / less-developed country"
   },
   {
     "id": "fda2e2d6",
